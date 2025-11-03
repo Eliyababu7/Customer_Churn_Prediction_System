@@ -1,26 +1,32 @@
-# Customer Churn Prediction — End-to-End ML Pipeline
+# 📉 Customer Churn Prediction System
 
-This is a complete, portfolio-ready project showing an end-to-end ML workflow on structured data:
-data → EDA → feature engineering → model training & evaluation → Streamlit app → (optional) deployment.
+An end-to-end **Machine Learning project** that predicts customer churn using telecom data.  
+It includes full data preprocessing, model training, SMOTE balancing, and a beautiful **Streamlit dashboard**.
 
-## Quickstart
+---
 
-```bash
-# 1) Create & activate a virtual environment (example: venv)
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
+## 🚀 Features
+- Data preprocessing (imputation, scaling, encoding)
+- Class imbalance handled with **SMOTE**
+- Models used: Logistic Regression, Random Forest, XGBoost
+- Auto feature engineering:
+  - `charges_per_tenure`
+  - `is_long_contract`
+  - `tenure_group`
+- Visual reports: ROC Curve, Confusion Matrix, Feature Importance
+- Interactive **Streamlit web app**
 
-# 2) Install requirements
-pip install -r requirements.txt
+---
 
-# 3) Explore the dataset (optional): open notebooks/1_eda.ipynb
+## 📊 Model Performance (Best Model: Logistic Regression)
+| Metric | Score |
+|---------|-------|
+| ROC-AUC | **0.702** |
+| Accuracy | **65.8%** |
+| Precision | 0.67 |
+| Recall | 0.66 |
+| F1-Score | 0.66 |
 
-# 4) Train & evaluate
-python src/train.py --config config/config.yaml
+---
 
-# 5) Run the Streamlit app
-streamlit run app/app_streamlit.py
-```
-
-The training script saves the best model to `artifacts/model.joblib` and evaluation metrics to `artifacts/metrics.json`.
-The Streamlit app lets you upload a CSV with the same schema and returns churn probabilities & labels.
+## 🧩 Folder Structure
