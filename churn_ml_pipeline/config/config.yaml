@@ -1,0 +1,20 @@
+data:
+  raw_csv: data/raw/telecom_churn_synthetic.csv
+  target: Churn
+  test_size: 0.2
+  random_state: 42
+
+modeling:
+  models:
+    - name: logistic_regression
+      type: logistic
+    - name: random_forest
+      type: random_forest
+    - name: xgboost
+      type: xgboost
+  scoring: roc_auc
+
+artifacts:
+  model_path: artifacts/model.joblib
+  metrics_path: artifacts/metrics.json
+  schema_path: artifacts/feature_schema.json
